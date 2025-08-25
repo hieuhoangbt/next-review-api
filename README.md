@@ -27,6 +27,17 @@ To learn more about Next.js, take a look at the following resources:
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
+
+## Environment Variables
+
+Tạo file `.env` từ file mẫu `.env.example` và cập nhật biến sau cho phù hợp:
+
+```
+NEXT_PUBLIC_GRAPHQL_URI=http://localhost:3000/graphql
+```
+
+Biến này dùng để cấu hình endpoint GraphQL cho Apollo Client.
+
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel

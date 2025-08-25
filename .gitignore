@@ -11,9 +11,24 @@
 
 # next.js
 /.next/
+# Node modules
+node_modules/
+
+# Build output
+.next/
 /out/
 
+# Env files
+.env
+
+# Logs
+npm-debug.log*
+
 # production
+
+# OS
+.DS_Store
+Thumbs.db
 /build
 
 # misc
